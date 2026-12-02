@@ -32,6 +32,7 @@ services:
       DB_USERNAME: root
       DB_PASSWORD: root
       DB_DATABASE: gachimura
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
 
   frontend:
     build:
